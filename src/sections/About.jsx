@@ -47,6 +47,10 @@ export default function About() {
               real-world smart-meter data, feature engineering, machine
               learning models, and weather-based forecasting.
             </p>
+
+            <p>
+              Worked as a Technical Co-Lead, contributing to technical activities, supporting peer learning, and collaborating with the team to encourage programming, problem-solving, and technical skill development among students.
+            </p>
           </div>
 
           <div className="mt-8">

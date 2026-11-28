@@ -91,4 +91,20 @@ export const projects = [
     demo: null,
     image: null,
   },
+  {
+    id: 6,
+    title:"VulnWatch-AI",
+    description:"A web application tht collect vulnerability data from various sources and uses AI to analyze and predict potential security threats. It provides a dashboard for monitoring vulnerabilities and generating reports.",
+    technologies:[
+      "React",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "AI",
+      "scraping",
+    ],
+    github:"https://github.com/pusalaspreetham-code/VulnWatch-AI",
+    demo: null,
+    image: null,
+  }
 ];
