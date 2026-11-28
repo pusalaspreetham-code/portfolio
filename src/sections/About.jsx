@@ -49,7 +49,7 @@ export default function About() {
             </p>
 
             <p>
-              Worked as a Technical Co-Lead, contributing to technical activities, supporting peer learning, and collaborating with the team to encourage programming, problem-solving, and technical skill development among students.
+              Worked as a Greeks for Greeks Technical Co-Lead, contributing to technical activities, supporting peer learning, and collaborating with the team to encourage programming, problem-solving, and technical skill development among students.
             </p>
           </div>
 
