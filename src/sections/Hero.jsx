@@ -30,6 +30,7 @@ export default function Hero() {
         {/* Role */}
         <p className="text-2xl md:text-3xl text-ink-500 dark:text-ink-400 italic mb-6">
           Web Developer & CS Student
+          Greeks for Greeks Technical Co-Lead
         </p>
 
         {/* Intro */}
