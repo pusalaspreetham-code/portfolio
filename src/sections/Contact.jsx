@@ -80,12 +80,15 @@ export default function Contact() {
               className="flex items-center gap-4 group">
               
               <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-ink-800 text-white group-hover:scale-110 transition">
+              <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-ink-800 dark:bg-ink-700 text-cream-50 group-hover:scale-110 transition">
                 {link.icon}
               </div>
 
               <div>
                 <p className="text-xs text-ink-400">{link.label}</p>
                 <p className="text-white">{link.value}</p>
+                <p className="text-xs text-ink-500 dark:text-ink-400">{link.label}</p>
+                <p className="text-ink-800 dark:text-cream-50">{link.value}</p>
               </div>
 
             </a>
@@ -94,6 +97,7 @@ export default function Contact() {
 
         {/* RIGHT FORM */}
         <div className="bg-[#111] border border-ink-700 rounded-2xl p-6">
+        <div className="bg-cream-100 dark:bg-[#111] border border-cream-200 dark:border-ink-700 rounded-2xl p-6">
 
           {status === "success" ? (
             <div className="text-center py-10">
@@ -109,6 +113,7 @@ export default function Contact() {
                 placeholder="Your name"
                 required
                 className="w-full p-3 rounded-xl bg-black border border-ink-700 text-white"
+                className="w-full p-3 rounded-xl bg-white dark:bg-black border border-cream-200 dark:border-ink-700 text-ink-800 dark:text-white placeholder:text-ink-500 dark:placeholder:text-ink-400"
               />
 
               <input
@@ -119,6 +124,7 @@ export default function Contact() {
                 placeholder="Your email"
                 required
                 className="w-full p-3 rounded-xl bg-black border border-ink-700 text-white"
+                className="w-full p-3 rounded-xl bg-white dark:bg-black border border-cream-200 dark:border-ink-700 text-ink-800 dark:text-white placeholder:text-ink-500 dark:placeholder:text-ink-400"
               />
 
               <textarea
@@ -129,12 +135,14 @@ export default function Contact() {
                 placeholder="Your message"
                 required
                 className="w-full p-3 rounded-xl bg-black border border-ink-700 text-white"
+                className="w-full p-3 rounded-xl bg-white dark:bg-black border border-cream-200 dark:border-ink-700 text-ink-800 dark:text-white placeholder:text-ink-500 dark:placeholder:text-ink-400"
               />
 
               <button
                 type="submit"
                 disabled={status === "sending"}
                 className="w-full py-3 rounded-xl bg-cream-200 text-black font-medium hover:bg-cream-100 transition"
+                className="w-full py-3 rounded-xl bg-ink-800 dark:bg-cream-200 text-cream-50 dark:text-black font-medium hover:bg-ink-700 dark:hover:bg-cream-100 transition"
               >
                 {status === "sending" ? "Sending..." : "Send Message"}
               </button>
